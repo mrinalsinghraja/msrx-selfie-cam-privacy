@@ -59,18 +59,18 @@
     <p>The app works with aeroplane mode on, which is the simplest way to check this policy for yourself. It makes no network requests of its own, with one optional exception you switch on yourself: the address for the GPS location tag, described below.</p>
 
     <h2>Camera</h2>
-    <p>The camera runs only while the camera screen is open. Live frames are processed in memory to show looks and effects in the viewfinder, and are discarded immediately. Nothing is recorded or written to storage until you press the shutter, or touch and hold it to record a video.</p>
+    <p>The camera runs only while the camera screen is open. Live frames are processed in memory to show looks and effects in the viewfinder, and are discarded immediately. Nothing is recorded or written to storage until you press the shutter, or touch and hold it to record a video. In Both mode one press takes a photo with each camera, one straight after the other.</p>
 
     <h2>Microphone</h2>
     <p>The microphone is used only to record sound for a video, while you hold the shutter down. The app asks for permission the first time you hold the shutter; if you say no, videos are recorded without sound.</p>
     <ul>
-      <li>Sound is captured only while a video is recording, and goes straight into that video file on your iPhone. Nothing is listened to, transcribed or analysed.</li>
+      <li>Sound is captured only while a video is recording, and goes straight into that video file on your iPhone. Nothing is listened to, transcribed or analysed. Loops never record sound.</li>
       <li>The video is saved to your Photos library when you let go of the shutter. It is never uploaded or sent anywhere.</li>
       <li>You can turn microphone access off at any time in Settings &rsaquo; Privacy &amp; Security &rsaquo; Microphone.</li>
     </ul>
 
     <h2>Face, hand and body information</h2>
-    <p>To retouch faces, keep the photo where everyone&rsquo;s eyes are open, blur or replace the background, and notice an open palm, the app uses Apple&rsquo;s on-device Vision framework to find faces, facial landmarks (such as the position of the eyes), hands and the outline of a person in each frame.</p>
+    <p>To retouch faces, keep the photo where everyone&rsquo;s eyes are open, blur or replace the background, add studio light, cut you out as a sticker, and notice an open palm, the app uses Apple&rsquo;s on-device Vision framework to find faces, facial landmarks (such as the position of the eyes), hands and the outline of a person or subject in each frame. When you turn on the smile shutter, Apple&rsquo;s on-device Core Image face detector also checks whether each face is smiling and whether its eyes are open.</p>
     <ul>
       <li>This information is calculated on your iPhone, used only to edit the photo you are taking or editing, and then discarded.</li>
       <li>It is never stored, never sent off your iPhone, never shared with anyone, never used to identify you, and never used for advertising, profiling or training any model.</li>
@@ -86,7 +86,7 @@
     </ul>
 
     <h2>Photos</h2>
-    <p>A photo is saved to your Photos library when you tap Done or Save in the editor; Discard throws it away. A video is saved as soon as you let go of the shutter. The app asks for <em>add-only</em> access: it can add photos and videos, but it cannot see, change or delete anything already in your library. When you choose a photo to edit, iOS hands the app only that one photo.</p>
+    <p>A photo is saved to your Photos library when you tap Done or Save in the editor; Discard throws it away. A video is saved as soon as you let go of the shutter, and a loop as soon as it is made. A sticker is saved only when you tap Save to Photos, or shared only when you tap Share. The app asks for <em>add-only</em> access: it can add photos and videos, but it cannot see, change or delete anything already in your library. When you choose a photo or video to edit, or photos for a collage, iOS hands the app only the ones you picked. If you add music from Files, iOS hands the app only that one sound file; it is mixed into your video on your iPhone and never sent anywhere. Edited videos and collages are saved as new items, and the originals stay as they are.</p>
 
     <h2>Lock Screen camera</h2>
     <p>Photos taken with the Lock Screen camera are saved straight to Photos if you have already allowed it. Otherwise they wait in a private folder on your iPhone, which only Selfie Cam can open, and are moved to Photos the next time you open the app. They are never uploaded.</p>
