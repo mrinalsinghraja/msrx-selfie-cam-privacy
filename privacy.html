@@ -53,7 +53,7 @@
   </nav>
   <div class="content">
     <h1>Privacy Policy</h1>
-    <p class="subtitle">MSRX AI Selfie Cam &nbsp;&middot;&nbsp; Last updated: 11 December 2026</p>
+    <p class="subtitle">MSRX AI Selfie Cam &nbsp;&middot;&nbsp; Last updated: 13 December 2026</p>
 
     <p class="lede">MSRX AI Selfie Cam collects no data. There is no account, no analytics, no advertising and no server to send anything to.</p>
     <p>The app works with aeroplane mode on, which is the simplest way to check this policy for yourself. It makes no network requests of its own, with one optional exception you switch on yourself: the address for the GPS location tag, described below.</p>
@@ -62,19 +62,61 @@
     <p>The camera runs only while the camera screen is open. Live frames are processed in memory to show looks and effects in the viewfinder, and are discarded immediately. Nothing is recorded or written to storage until you press the shutter, or touch and hold it to record a video. In Both mode one press takes a photo with each camera, one straight after the other.</p>
 
     <h2>Microphone</h2>
-    <p>The microphone is used only to record sound for a video, while you hold the shutter down. The app asks for permission the first time you hold the shutter; if you say no, videos are recorded without sound.</p>
+    <p>The microphone is used for two things: sound for the videos you record, and, only if you turn it on, the voice shutter. The app asks for permission the first time you hold the shutter to record, or when you switch on the voice shutter; if you say no, videos are recorded without sound and the voice shutter stays off.</p>
     <ul>
-      <li>Sound is captured only while a video is recording, and goes straight into that video file on your iPhone. Nothing is listened to, transcribed or analysed. Loops never record sound.</li>
+      <li>For a video, sound goes straight into that video file on your iPhone. Loops never record sound.</li>
       <li>The video is saved to your Photos library when you let go of the shutter. It is never uploaded or sent anywhere.</li>
       <li>You can turn microphone access off at any time in Settings &rsaquo; Privacy &amp; Security &rsaquo; Microphone.</li>
     </ul>
+
+    <h2>Voice shutter</h2>
+    <p>The voice shutter is off unless you turn it on in the camera&rsquo;s &hellip; menu. Then, while the camera screen is open, the app listens for words such as &ldquo;cheese&rdquo; or &ldquo;click&rdquo; and takes the photo when it hears one.</p>
+    <ul>
+      <li>Speech is recognised by Apple&rsquo;s speech recognition running on your iPhone. The app only runs it where your iPhone can recognise speech offline, and tells it never to use the network, so your voice is not sent to Apple or anyone else. If your iPhone can&rsquo;t recognise speech offline, the voice shutter stays off.</li>
+      <li>The app asks for speech recognition permission only when you switch the voice shutter on, or when you first tap Captions from speech (below). You can turn it off in Settings &rsaquo; Privacy &amp; Security &rsaquo; Speech Recognition.</li>
+      <li>Nothing you say is recorded, stored or kept: the recognised words are checked for the trigger word in memory and discarded.</li>
+    </ul>
+
+    <h2>Captions from speech</h2>
+    <p>In the video editor, Captions from speech writes out the words said in your video as subtitles. It runs only when you tap it.</p>
+    <ul>
+      <li>The sound of your video is recognised by Apple&rsquo;s speech recognition running on your iPhone, with the same rule as the voice shutter: the app tells it never to use the network, and if your iPhone can&rsquo;t recognise speech offline in your language, there are no captions. Your video&rsquo;s sound is not sent to Apple or anyone else.</li>
+      <li>The app asks for speech recognition permission the first time you tap Captions from speech. It does not need the microphone.</li>
+      <li>The written words stay in the editor so you can correct them, and become part of the new video only if you save it. They are not stored anywhere else.</li>
+    </ul>
+
+    <h2>Look codes</h2>
+    <p>A look code is a QR code that holds only a look&rsquo;s settings: which look, how strong, any film extras, or the sliders and name of a look you made. It never holds a photo. Codes are drawn and read on your iPhone; nothing is looked up or sent anywhere.</p>
+    <ul>
+      <li>When you choose a picture under Read a code from a photo, the app reads it once with Apple&rsquo;s on-device code reader and keeps nothing. Only that picture is shared with the app, through Apple&rsquo;s photo picker, so no Photos permission is needed.</li>
+      <li>When you scan a code with the iPhone Camera, iOS opens its <code>msrxselfiecam://</code> link in Selfie Cam. The app shows what the look holds and changes nothing until you tap Use this look.</li>
+    </ul>
+
+    <h2>SharePlay photo booth</h2>
+    <p>On a FaceTime call, you can start the SharePlay photo booth from the camera&rsquo;s &hellip; menu, or join one a friend started. It does nothing until someone starts it and the people on the call choose to join.</p>
+    <ul>
+      <li>Each phone takes its own photo with its own camera. <strong>No photo or video is sent to anyone</strong>; every photo stays on the phone that took it, and is saved only as you choose, as with any other photo.</li>
+      <li>The only things passed between phones are the moment to count down to and, if someone taps Share my look, a look code (which holds a look&rsquo;s settings, never a picture). Nobody&rsquo;s look changes unless they tap Use.</li>
+      <li>These small messages travel through Apple&rsquo;s SharePlay service, end-to-end encrypted, under <a href="https://www.apple.com/legal/privacy/">Apple&rsquo;s privacy policy</a>. They never reach a server of ours, and we can&rsquo;t see who is on the call. The app keeps nothing after the booth ends.</li>
+    </ul>
+
+    <h2>Apple Watch remote</h2>
+    <p>If you turn on Apple Watch remote in the camera&rsquo;s &hellip; menu and open Selfie Cam on your Apple Watch, the iPhone sends a small, low-resolution copy of the viewfinder to your watch a few times a second, and a small copy of each photo taken from the watch. The watch sends back the shutter, timer and camera-switch taps. This goes directly between your own iPhone and watch through Apple&rsquo;s WatchConnectivity; nothing goes to a server, and the watch keeps nothing after you close the app. Photos taken from the watch are saved to your Photos library with your look, as if you had saved them in the editor.</p>
 
     <h2>Face, hand and body information</h2>
     <p>To retouch faces, keep the photo where everyone&rsquo;s eyes are open, blur or replace the background, add studio light, cut you out as a sticker, and notice an open palm, the app uses Apple&rsquo;s on-device Vision framework to find faces, facial landmarks (such as the position of the eyes), hands and the outline of a person or subject in each frame. When you turn on the smile shutter, Apple&rsquo;s on-device Core Image face detector also checks whether each face is smiling and whether its eyes are open.</p>
     <ul>
       <li>This information is calculated on your iPhone, used only to edit the photo you are taking or editing, and then discarded.</li>
       <li>It is never stored, never sent off your iPhone, never shared with anyone, never used to identify you, and never used for advertising, profiling or training any model.</li>
-      <li>The app does not use the TrueDepth face-mapping (ARKit face tracking) APIs, and does not create face prints or any biometric identifier.</li>
+      <li>The app does not create face prints or any biometric identifier.</li>
+    </ul>
+
+    <h2>3D lenses (TrueDepth face tracking)</h2>
+    <p>3D lenses are a separate screen you open yourself from the Props tab, on iPhones with a TrueDepth front camera. While that screen is open, the app uses Apple&rsquo;s ARKit face tracking to read the shape and position of each face in view, up to three at once (a face mesh, the position of the eyes, how the head is turned, and expressions such as how far the mouth is open, raised eyebrows, a smile or puffed cheeks) many times a second, so glasses, hats, ears and face paint can follow each face and some lenses can react to expressions.</p>
+    <ul>
+      <li>This face data is used only in your iPhone&rsquo;s memory to draw the live lens, and is discarded as soon as each frame is drawn or the screen is closed.</li>
+      <li>It is never saved, never sent off your iPhone, never shared with anyone (including us), never used to identify or recognise you, and never used for advertising, profiling, analytics or training any model.</li>
+      <li>The only thing kept is a photo you choose to take, which opens in the editor like any other photo and is saved to Photos only as described below.</li>
     </ul>
 
     <h2>Location</h2>
@@ -86,7 +128,7 @@
     </ul>
 
     <h2>Photos</h2>
-    <p>A photo is saved to your Photos library when you tap Done or Save in the editor; Discard throws it away. A video is saved as soon as you let go of the shutter, and a loop as soon as it is made. A sticker is saved only when you tap Save to Photos, or shared only when you tap Share. The app asks for <em>add-only</em> access: it can add photos and videos, but it cannot see, change or delete anything already in your library. When you choose a photo or video to edit, or photos for a collage, iOS hands the app only the ones you picked. If you add music from Files, iOS hands the app only that one sound file; it is mixed into your video on your iPhone and never sent anywhere. Edited videos and collages are saved as new items, and the originals stay as they are.</p>
+    <p>A photo is saved to your Photos library, with its look, as soon as you take it (Settings &rsaquo; Save every shot, on unless you turn it off; with it off, a photo is saved only when you tap Save in the editor). A video is saved as soon as you let go of the shutter, and a loop as soon as it is made. A sticker is saved only when you tap Save to Photos, or shared only when you tap Share. The app asks for <em>add-only</em> access: it can add photos and videos, but it cannot see, change or delete anything already in your library. When you choose a photo or video to edit, or photos for a collage, iOS hands the app only the ones you picked. If you add music from Files, iOS hands the app only that one sound file; it is mixed into your video on your iPhone and never sent anywhere. Edited videos and collages are saved as new items, and the originals stay as they are.</p>
 
     <h2>Lock Screen camera</h2>
     <p>Photos taken with the Lock Screen camera are saved straight to Photos if you have already allowed it. Otherwise they wait in a private folder on your iPhone, which only Selfie Cam can open, and are moved to Photos the next time you open the app. They are never uploaded.</p>
